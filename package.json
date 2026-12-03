@@ -1,0 +1,17 @@
+{
+  "name": "lecture-7",
+  "version": "1.0.0",
+  "author": "",
+  "main": "index.js",
+  "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "scripts": {
+    "test": "vitest run --watch"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "vitest": "^5.1.2"
+  }
+}
